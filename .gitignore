@@ -1,0 +1,17 @@
+/node_modules
+/vendor
+.env
+.env.*
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/storage/*.key
+/.idea
+/.vscode
+.DS_Store
+composer.lock
+public/storage
+*.sqlite
+database/database.sqlite
